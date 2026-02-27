@@ -1,0 +1,22 @@
+Help guide:
+
+MANIPULATING KEYS
+-----------------
+
+-- "new-key"              Create and save a new key-value pair
+-- "edit-key"             Edit value of a specific key
+-- "del-key"              Delete a specific key-value pair
+
+
+DISPLAYING KEYS, VALUES AND INFO
+---------------------------------
+
+-- "show-key-values"      Display all keys with their respective value
+-- "show-keys"            Display keys only present
+-- "version"              Display version 
+
+EXITING
+-------
+
+-- "\exit"                 Exit or close the program
+-- "\esc", "\cancel"       Exit from mode (like editing, creating, deleting keys mode)
